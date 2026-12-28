@@ -1,4 +1,4 @@
-# Xgo Local Events — v100.0
+# Xgo Local Events — v1000.0
 
 An original demo events board for Sunshine Coast local markets and community events. Single file, works offline — open `index.html` in a browser.
 
@@ -65,3 +65,17 @@ Not published anywhere: no GitHub, Google Drive or Gumroad upload was made for t
 ## Contribute
 
 Want to help add to this project? See [CONTRIBUTING.md](CONTRIBUTING.md). Contributions are welcome via pull request and are licensed to Joel Garland / Xgo — see CONTRIBUTING.md for details.
+
+
+## New specifications (28 Dec 2026) — v1000.0
+
+Local upgrade to the Xgo new specifications; not published/pushed in this run. Separate and single-purpose.
+
+- **Version:** v1000.0, shown in the app and page title.
+- **Navigation:** left-hand scrolling icon rail; every rail button works (Top, the main sections, and Help/limits).
+- **Phone-first:** responsive layout checked for no horizontal overflow at 390px wide; everything stays in line.
+- **Honest demo limits:** Demo board with sample/local listings only — not a live events feed; always check the venue/organiser before going, and ticket links go to the official seller.
+- **Local / privacy:** Favourites stay in this browser on this device; no network calls except official outbound ticket links you tap.
+- **How to use:** open `index.html` in a browser, use the left icon rail to jump between sections, and read the Help/limits note at the top. Run `node test.js` for the test suite.
+- **Guide/promo:** step-by-step guide (`guide.png`) and promo video (`promo.mp4`) are referenced where they exist in the GitHub package; they are not added locally in this run.
+- **Licence / permission rules:** All Rights Reserved © Joel Garland / Xgo (see `LICENSE`). Ask first / open an issue before coding, pull request only, at least 1 approval, and moelzy merges.
