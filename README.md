@@ -55,7 +55,7 @@ Original design, no copied branding, no external scripts or images.
 
 jsdom tests (test script in `/tmp/localevents-test/test.js`, jsdom from `/tmp/xgo-test/node_modules`): page loads with 16 events (4 markets + 12 demo: 2 music, 2 art, 8 community), market days/hours exactly as given, no invented hours for Eumundi/Noosa, all demo events labelled DEMO, Saturday/Sunday/Weekend filtering, Today view, type filters (Music 2, Art 2, Markets 4, Community 8), Ticketek links only on the 3 ticketed demo events and only to the verified Queensland what's-on URL, no invented Ticketek event URLs anywhere in the file, detail panel Ticketek button shown/hidden per event, category sort (music first — caught a real 0-is-falsy bug), debounced search, all four sorts, clear-all filters, week view (7 rows, busiest/quietest computed), week-row click to filter, detail panel (open/close/Escape/focus in and back, copy text), favourites add/remove/persist, favourites-only view, favourites `.txt` and filtered `.csv` exports (CSV now has Category + Tickets columns), dark-mode toggle + persistence, demo log + clear, skip link, aria-live count, print/reduced-motion/responsive CSS, spacing scale, no fetch/XHR. Re-tested after the Ticketek rework (13 Dec 2026): **40/40 jsdom checks pass, 0 JS errors**; `node --check` PASS on the extracted inline script.
 
-Suggested price if listed on Gumroad: US$19 — unchanged. Suggested GitHub repo (private, after approval): `Xgo-Local-Events`.
+Subscription: A$20/month — unchanged. Suggested GitHub repo (private, after approval): `Xgo-Local-Events`.
 
 Not published anywhere: no GitHub, Google Drive or Gumroad upload was made for this upgrade.
 
@@ -79,3 +79,12 @@ Local upgrade to the Xgo new specifications; not published/pushed in this run. S
 - **How to use:** open `index.html` in a browser, use the left icon rail to jump between sections, and read the Help/limits note at the top. Run `node test.js` for the test suite.
 - **Guide/promo:** step-by-step guide (`guide.png`) and promo video (`promo.mp4`) are referenced where they exist in the GitHub package; they are not added locally in this run.
 - **Licence / permission rules:** All Rights Reserved © Joel Garland / Xgo (see `LICENSE`). Ask first / open an issue before coding, pull request only, at least 1 approval, and moelzy merges.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+
